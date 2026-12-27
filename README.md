@@ -1,53 +1,51 @@
-# JB-FAN-CUP
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:172554,100:2563EB&height=180&section=header&text=JB%20FAN%20CUP&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Esports%20Team%20Directory%20%7C%20Live%20Search&descAlignY=60&descSize=15" width="100%" alt="JB FAN CUP — esports teams directory" />
+  <p><strong>A simple, searchable directory for organizing esports teams into groups.</strong></p>
+  <p><a href="https://jb-fan-cup.vercel.app">Live Website</a> · <a href="https://github.com/alredowanahmed/JB-FAN-CUP">Source</a></p>
+  <p><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3" alt="CSS3" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827" alt="JavaScript" /></p>
+</div>
 
-# Esports Teams Directory Website
+## Overview
 
-This repository contains the code for a simple, user-friendly website designed to list and display esports teams organized into various groups. The website is built using core web technologies: HTML for structure, CSS for styling and responsive layout, and JavaScript for interactive features like a real-time search functionality.
+**JB FAN CUP** is a lightweight esports team directory. It organizes team entries into predefined groups and provides a search field that filters the displayed teams as the user types.
 
-## Description
-
-The Esports Teams Directory website provides an organized overview of esports teams, categorized into different groups (e.g., Group g, Group h, etc.). Each team entry includes its name, email, and associated username. The site is designed with a clean UI/UX, ensuring it's accessible and easy to navigate on various devices.
+The directory is built with browser-native technologies and does not require a framework or build pipeline.
 
 ## Features
 
-*   **Team Listing:** Displays a comprehensive list of esports teams across different predefined groups.
-*   **Grouped Organization:** Teams are clearly segmented into their respective groups for easy browsing.
-*   **Detailed Information:** Each team card shows the team name, email address, and username.
-*   **Responsive Design:** The layout adapts seamlessly to different screen sizes, providing a consistent experience on desktops, tablets, and mobile phones.
-*   **Search Functionality:** An integrated search bar allows users to quickly find specific teams by typing their names, with results updating in real-time.
-*   **User-Friendly Interface:** Clean design with clear typography, intuitive navigation, and subtle visual cues.
+| Feature | Description |
+|---|---|
+| Team directory | Display team entries in a structured layout |
+| Group organization | Separate teams into predefined groups |
+| Team details | Show the team name and associated registration fields |
+| Live search | Filter matching teams while typing |
+| Responsive layout | Adapt the directory for desktop and mobile screens |
 
-## Technologies Used
+## Technology
 
-*   **HTML5:** For structuring the web content semantically.
-*   **CSS3:** For styling, layout (including responsive grid design), and visual presentation.
-*   **JavaScript:** For implementing interactive features, specifically the team search functionality.
+- HTML5 for document structure
+- CSS3 for responsive styling
+- Vanilla JavaScript for search and interface behaviour
 
-## File Structure
+## Run locally
 
-*   `index.html`: The main HTML file containing all the website's content and structure.
-*   `style.css`: The CSS file responsible for the website's visual appearance, layout, and responsiveness.
-*   `script.js`: The JavaScript file that adds interactivity, primarily the search functionality.
+Clone the repository and open the main page:
 
-## Setup and Usage
+```bash
+git clone https://github.com/alredowanahmed/JB-FAN-CUP.git
+cd JB-FAN-CUP
+```
 
-To view the website, simply follow these steps:
+Open `index.html` in a browser. No dependency installation is required for the static directory.
 
-1.  **Download/Save the Files:**
-    *   Save the HTML code provided as `index.html`.
-    *   Save the CSS code provided as `style.css`.
-    *   Save the JavaScript code provided as `script.js`.
-    *   **Crucially, ensure all three files (`index.html`, `style.css`, `script.js`) are saved in the same directory/folder.**
+## Data and privacy
 
-2.  **Open in Browser:**
-    *   Locate the `index.html` file in your file explorer.
-    *   Open `index.html` with your preferred web browser (e.g., Chrome, Firefox, Safari, Edge).
+Team registration details may include email addresses or usernames. Publish only details that teams have agreed to share publicly. Avoid committing private registration sheets, phone numbers, or other personal data.
 
-The website should now be visible and fully functional.
+## Live website
 
-## How to Use the Search
+[jb-fan-cup.vercel.app](https://jb-fan-cup.vercel.app)
 
-1.  Once the website is open, you will see a search bar at the top.
-2.  Start typing the name of the team you are looking for into the search bar.
-3.  As you type, the list of teams will automatically filter, displaying only those teams whose names match your input.
-4.  To see all teams again, clear the search bar.
+## Author
+
+Created by **Protex** · [GitHub profile](https://github.com/alredowanahmed)
